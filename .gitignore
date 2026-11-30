@@ -1,0 +1,3 @@
+*.o
+des_aes_demo
+test_vectors
